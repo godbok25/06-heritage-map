@@ -4,6 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>국가지정유산 지도 · 국보와 보물</title>
+<meta name="description" content="국보 98건과 보물 742건, 국가지정유산 840건의 위치를 한 장의 지도에서 살펴봅니다. 사진 미리보기, 지역·명칭 검색, 내 위치 기준 가까운 순 정렬과 길찾기를 지원합니다.">
+<meta name="keywords" content="국가지정유산, 국가유산, 문화유산, 국보, 보물, 문화재 지도, 국가유산청, 유적지, 길찾기, Leaflet">
+<meta name="author" content="임훈정">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#528285">
+<link rel="canonical" href="https://godbok25.github.io/06-heritage-map/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f6f4ef'/%3E%3Cpath d='M32 6c-10.5 0-19 8.3-19 18.6C13 38.5 32 58 32 58s19-19.5 19-33.4C51 14.3 42.5 6 32 6z' fill='%23528285'/%3E%3Ccircle cx='32' cy='24.5' r='8' fill='%23f6f4ef'/%3E%3Ccircle cx='32' cy='24.5' r='4' fill='%23826587'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="국가지정유산 지도">
+<meta property="og:title" content="국가지정유산 지도 · 국보와 보물">
+<meta property="og:description" content="국보 98건과 보물 742건, 국가지정유산 840건의 위치를 한 장의 지도에서 살펴봅니다. 사진 미리보기, 지역·명칭 검색, 내 위치 기준 가까운 순 정렬과 길찾기를 지원합니다.">
+<meta property="og:url" content="https://godbok25.github.io/06-heritage-map/">
+<meta property="og:image" content="https://godbok25.github.io/06-heritage-map/thumbnail.jpg">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="288">
+<meta property="og:image:alt" content="국보와 보물 840건이 표시된 국가지정유산 지도 화면">
+<meta property="og:video" content="https://godbok25.github.io/06-heritage-map/thumbnail.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="512">
+<meta property="og:video:height" content="288">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="국가지정유산 지도 · 국보와 보물">
+<meta name="twitter:description" content="국보 98건과 보물 742건, 국가지정유산 840건의 위치를 한 장의 지도에서 살펴봅니다. 사진 미리보기, 지역·명칭 검색, 내 위치 기준 가까운 순 정렬과 길찾기를 지원합니다.">
+<meta name="twitter:image" content="https://godbok25.github.io/06-heritage-map/thumbnail.jpg">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -74,6 +99,7 @@ body.has-location #locate:hover{background:var(--wash)}
 .route-distance-label{width:max-content;white-space:nowrap;border-radius:6px;padding:4px 7px;font:600 14px Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;box-shadow:0 1px 5px rgba(0,0,0,.25)}
 .route-distance-label{background:#fff;color:var(--ink)}
 footer{padding:10px 20px 14px;border-top:1px solid var(--line);font-size:11px;color:var(--sub);line-height:1.5}
+footer .copy{display:inline-block;margin-top:4px;color:var(--ink);opacity:.7}
 
 /* 개별 핀: 국보는 크게, 보물은 작게 */
 .hpin{border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.28),0 1px 3px rgba(0,0,0,.25);transition:transform .12s}
@@ -157,7 +183,7 @@ footer{padding:10px 20px 14px;border-top:1px solid var(--line);font-size:11px;co
     </div>
     <div id="count"></div>
     <ul id="list"></ul>
-    <footer>자료: 국가유산청 국가지정유산 공간정보·오픈API. 지정번호는 2021년 11월 폐지되어 참고용으로만 표기합니다.<br>유산 설명 출처: 국가유산청 Open API<br>경로 데이터 © OpenStreetMap contributors, Valhalla</footer>
+    <footer>자료·사진: 국가유산청 (국가지정유산 공간정보·Open API). 지정번호는 2021년 11월 폐지되어 참고용으로만 표기합니다.<br>경로 데이터 © OpenStreetMap contributors, Valhalla<br><span class="copy">© 2026 임훈정</span></footer>
 </aside>
 <div id="map" role="region" aria-label="국가지정유산 지도"></div>
 
